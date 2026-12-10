@@ -8,7 +8,7 @@ public abstract class Material {
 
     
 
-    public Material(String codigo, String titulo, boolean disponible) {
+    public Material(String codigo, String titulo) {
         if (codigo == null || codigo.isBlank())
             throw new IllegalArgumentException("El código no puede estar vacio");
 
